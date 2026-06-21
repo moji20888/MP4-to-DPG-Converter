@@ -1,0 +1,19 @@
+# Python缓存文件
+__pycache__/
+*.pyc
+*.pyo
+
+# 虚拟环境
+venv/
+env/
+
+# IDE配置文件（比如VSCode的）
+.vscode/
+.idea/
+
+# 项目运行时产生的临时文件和输出文件夹
+DPG_Output/
+temp_*.mp2
+temp_*.m1v
+temp_*.avi
+temp_*.dpg
